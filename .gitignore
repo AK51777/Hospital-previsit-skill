@@ -1,0 +1,24 @@
+# ===== 本地生成物 —— 留在本地，不上传公开仓库 =====
+
+# 技能运行产生的研究报告与项目存档（含真实医院调研数据）
+previsit_research*.md
+项目存档/
+信息纪要/
+*.local.md
+*.draft.md
+
+# ===== 本地配置与临时文件 =====
+local/
+tmp/
+*.tmp
+*.bak
+*.log
+
+# ===== 编辑器 / IDE =====
+.idea/
+.vscode/
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
